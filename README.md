@@ -8,7 +8,7 @@
 
 **Institution:** University of Aberdeen
 
-**Last Modified:** October 5th 2025
+**Last Modified:** October 8th 2025
 
 ## Summary
 
@@ -21,3 +21,5 @@
 ### Execution
 
 ## Documentation
+
+### [BruteForceCrack](BruteForceCrack.py)
