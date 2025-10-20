@@ -28,3 +28,13 @@ def __nextLex(string, alph):
 
     else:
         return __nextLex(string[:len(string)-1], alph) + alph[0]
+
+# bruteForceCrack()
+# @param hash  string representing a hash
+# @param hfunc  string representing the name of the function from hashlib used
+#   to get the hash value
+# @param alph  string containing the characters used for generating passwords
+# @param password  string representing password to test
+def bruteForceCrack(hash, hfunc, alph, password):
+    # SKELETON
+    return password

@@ -35,3 +35,10 @@ new value.
 This is a private function which takes two strings, one being the string used 
 to get the next string in shortlex order, and the other containing the 
 characters to be considered.
+
+#### bruteForceCrack(hash, hfunc, alph, password)
+
+This is a public function which takes a hash, a hash function, a string of 
+characters to use when generating passwords, and a password to test. The 
+function keeps generating passwords and checking if using the hash function on 
+one of them will yield the hash.
