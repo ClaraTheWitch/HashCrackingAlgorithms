@@ -20,11 +20,11 @@ def __replaceCharAt(string, oldIdx, newVal):
 # @return  string which comes next in shortlex order
 def __nextLex(string, alph):
 
-    if(string[len(string)-1] != alph[len(string)-1]):
-        return __replaceCharAt(string, len(string)-1, alph[alph.rfind(string[len(string)-1]) + 1])
+    if(string[len(string)-1] != alph[len(alph)-1]):
+        return __replaceCharAt(string, len(string)-1, alph[alph.rindex(string[len(string)-1]) + 1])
 
-    elif(string[len(string)-1] == alph[len(string)-1] and string[len(string)-1] == 0 ):
-        return alph[0] + string
+    elif(string[len(string)-1] == alph[len(alph)-1] and len(string) == 1 ):
+        return alph[0]+alph[0]
 
     else:
-        return __nextLex(string[:len(string)-1], alph)
+        return __nextLex(string[:len(string)-1], alph) + alph[0]
