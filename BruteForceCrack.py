@@ -6,15 +6,15 @@
 #   the hashlib module. It also takes a string consisting of the characters to
 #   be used in generating passwords.
 
-# replaceCharAt()
+# __replaceCharAt()
 # @param string  string which will have a character replaced
 # @param oldIdx  int representing index of character to be replaced
 # @param newVal  value to be placed where old character was
 # @return  new string with character replaced
-def __replaceAt(string, oldIdx, newVal):
-    return string[:oldIdx] + newVal + string[oldIdx:]
+def __replaceCharAt(string, oldIdx, newVal):
+    return string[:int(oldIdx)] + str(newVal) + string[int(oldIdx)+1:]
 
-# nextLex()
+# __nextLex()
 # @param text  string containing characters in the given alphabet
 # @param alph  string containing the characters being used
 # @return  string which comes next in shortlex order
