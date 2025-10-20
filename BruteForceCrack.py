@@ -11,5 +11,12 @@
 # @param alph  string containing the characters being used
 # @return  string which comes next in shortlex order
 def __nextLex(string, alph):
-    # SKELETON
-    return string
+
+    if(string[len(string)-1] != alph[len(string)-1]):
+        return string
+
+    elif(string[len(string)-1] == alph[len(string)-1] and string[len(string)-1] == 0 ):
+        return string
+
+    else:
+        return __nextLex(string, alph)
