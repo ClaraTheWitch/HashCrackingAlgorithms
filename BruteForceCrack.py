@@ -21,10 +21,10 @@ def __replaceCharAt(string, oldIdx, newVal):
 def __nextLex(string, alph):
 
     if(string[len(string)-1] != alph[len(string)-1]):
-        return string
+        return __replaceCharAt(string, len(string)-1, alph[alph.rfind(string[len(string)-1]) + 1])
 
     elif(string[len(string)-1] == alph[len(string)-1] and string[len(string)-1] == 0 ):
-        return string
+        return alph[0] + string
 
     else:
-        return __nextLex(string, alph)
+        return __nextLex(string[:len(string)-1], alph)
