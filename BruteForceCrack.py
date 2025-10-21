@@ -1,10 +1,13 @@
 # Brute Force Crack
 # Author: Clara Siefke
-# Last Modified: October 20th 2025
+# Last Modified: October 21st 2025
 # Summary: Provides a function which takes a list of hashes as input and
 #   outputs a list of the corresponding passwords. It accepts hash functions from
 #   the hashlib module. It also takes a string consisting of the characters to
 #   be used in generating passwords.
+
+# MODULES
+import hashlib
 
 # __replaceCharAt()
 # @param string  string which will have a character replaced
@@ -36,5 +39,13 @@ def __nextLex(string, alph):
 # @param alph  string containing the characters used for generating passwords
 # @param password  string representing password to test
 def bruteForceCrack(hash, hfunc, alph, password):
-    # SKELETON
-    return password
+
+    h = hashlib.new(hfunc)
+
+    h.update(password.encode())
+
+    if(h.hexdigest() == hash):
+        return password
+
+    else:
+        return bruteForceCrack(hash, hfunc, alph, __nextLex(password, alph))
