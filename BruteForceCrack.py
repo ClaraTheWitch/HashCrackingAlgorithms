@@ -8,6 +8,10 @@
 
 # MODULES
 import hashlib
+import sys
+
+# Increase Recursion Limit
+sys.setrecursionlimit(50000)
 
 # __replaceCharAt()
 # @param string  string which will have a character replaced
