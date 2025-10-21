@@ -44,12 +44,12 @@ def __nextLex(string, alph):
 # @param password  string representing password to test
 def bruteForceCrack(hash, hfunc, alph, password):
 
-    h = hashlib.new(hfunc)
+    h = hashlib.new(str(hfunc))
 
-    h.update(password.encode())
+    h.update(str(password).encode())
 
-    if(h.hexdigest() == hash):
+    if(h.hexdigest() == str(hash)):
         return password
 
     else:
-        return bruteForceCrack(hash, hfunc, alph, __nextLex(password, alph))
+        return bruteForceCrack(str(hash), str(hfunc), str(alph), __nextLex(password, alph))
