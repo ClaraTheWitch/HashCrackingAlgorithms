@@ -11,7 +11,7 @@ import hashlib
 import sys
 
 # Increase Recursion Limit
-sys.setrecursionlimit(50000)
+sys.setrecursionlimit(sys.getrecursionlimit())
 
 # __replaceCharAt()
 # @param string  string which will have a character replaced
