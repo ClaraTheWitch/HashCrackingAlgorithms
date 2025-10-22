@@ -1,6 +1,6 @@
 # Brute Force Crack
 # Author: Clara Siefke
-# Last Modified: October 21st 2025
+# Last Modified: October 22nd 2025
 # Summary: Provides a function which takes a list of hashes as input and
 #   outputs a list of the corresponding passwords. It accepts hash functions from
 #   the hashlib module. It also takes a string consisting of the characters to
@@ -42,6 +42,7 @@ def __nextLex(string, alph):
 #   to get the hash value
 # @param alph  string containing the characters used for generating passwords
 # @param password  string representing password to test
+# @return  the password which produces the given hash as a string
 def bruteForceCrack(hash, hfunc, alph, password):
 
     h = hashlib.new(str(hfunc))
@@ -60,6 +61,10 @@ def bruteForceCrack(hash, hfunc, alph, password):
 #   to get the hash value
 # @param alph  string containing the characters used for generating passwords
 # @param password  string representing password to test
+# @return  an array of passwords corresponding to the given hashes
 def bfListCrack(hashList, hfunc, alph, password):
-    # SKELETON
+
+    for i in range(0, len(hashList)):
+        hashList[i] = bruteForceCrack(str(hashList[i]), str(hfunc), str(alph), str(password))
+
     return hashList
