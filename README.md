@@ -41,4 +41,10 @@ characters to be considered.
 This is a public function which takes a hash, a hash function, a string of 
 characters to use when generating passwords, and a password to test. The 
 function keeps generating passwords and checking if using the hash function on 
-one of them will yield the hash.
+one of them will yield the hash. The corresponding password is returned.
+
+#### bfListCrack(hashList, hfunc, alph, password)
+
+This function is similar to bruteForceCrack(), but takes an array of hashes 
+instead of a single string. It returns the list of passwords corresponding to 
+the given hashes.

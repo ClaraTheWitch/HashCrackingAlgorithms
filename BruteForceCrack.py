@@ -53,3 +53,13 @@ def bruteForceCrack(hash, hfunc, alph, password):
 
     else:
         return bruteForceCrack(str(hash), str(hfunc), str(alph), __nextLex(password, alph))
+
+# bfListCrack()
+# @param hashList  array containing strings representing hashes
+# @param hfunc  string representing the name of the function from hashlib used
+#   to get the hash value
+# @param alph  string containing the characters used for generating passwords
+# @param password  string representing password to test
+def bfListCrack(hashList, hfunc, alph, password):
+    # SKELETON
+    return hashList
