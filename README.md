@@ -8,7 +8,7 @@
 
 **Institution:** University of Aberdeen
 
-**Last Modified:** October 22nd 2025
+**Last Modified:** October 24th 2025
 
 ## Summary
 
@@ -48,3 +48,6 @@ one of them will yield the hash. The corresponding password is returned.
 This function is similar to bruteForceCrack(), but takes an array of hashes 
 instead of a single string. It returns the list of passwords corresponding to 
 the given hashes.
+
+### [DictionaryCrack](DictionaryCrack.py)
+
