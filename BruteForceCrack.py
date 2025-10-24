@@ -1,6 +1,6 @@
 # Brute Force Crack
 # Author: Clara Siefke
-# Last Modified: October 22nd 2025
+# Last Modified: October 23rd 2025
 # Summary: Provides a function which takes a list of hashes as input and
 #   outputs a list of the corresponding passwords. It accepts hash functions from
 #   the hashlib module. It also takes a string consisting of the characters to

@@ -51,3 +51,8 @@ the given hashes.
 
 ### [DictionaryCrack](DictionaryCrack.py)
 
+#### dictionaryCrack(hash, hfunc, dictionary)
+
+This is a public function which takes a hash, a hash function, and a 
+dictionary (optional), and returns the password which generates the given hash 
+using the given hash function.
