@@ -19,9 +19,10 @@ import hashlib
 # @return  the password which generates the given hash
 def dictionaryCrack(hash, hfunc, dictionary = "PasswordDictionary.txt"):
 
-    h = hashlib.new(str(hfunc))
-
-    for password in dictionary:
-        h.update(str(password).encode())
-        if(h.hexdigest() == str(hash)):
-            return str(password)
+    with open(str(dictionary), "rt") as file:
+        for password in file:
+            h = hashlib.new(str(hfunc))
+            h.update(str(password)[:len(password)-1].encode())
+            if(h.hexdigest() == str(hash)):
+                return str(password)[:len(password)-1]
+    return "not found"
