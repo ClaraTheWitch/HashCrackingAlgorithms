@@ -1,6 +1,6 @@
 # Dictionary Crack
 # Author: Clara Siefke
-# Last Modified: October 24th 2025
+# Last Modified: October 25th 2025
 # Summary: Provides a function which takes a list of hashes as input and
 #   outputs a list of the corresponding passwords. It accepts hash functions from
 #   the hashlib module. By default, it uses a password dictionary
@@ -26,3 +26,16 @@ def dictionaryCrack(hash, hfunc, dictionary = "PasswordDictionary.txt"):
             if(h.hexdigest() == str(hash)):
                 return str(password)[:len(password)-1]
     return "not found"
+
+# dictionaryCrack()
+# @param hashlist  array of strings representing a hash
+# @param hfunc  string representing the name of the function from hashlib used
+#   to get the hash value
+# @param dictionary  a textfile containing the passwords to check. PasswordDictionary.txt by default
+# @return  the array of passwords which generate the given hashes
+def dictListCrack(hashList, hfunc, dictionary = "PasswordDictionary.txt"):
+
+    for i in range(0, len(hashList)):
+        hashList[i] = dictionaryCrack(str(hashList[i]), str(hfunc), dictionary)
+
+    return hashList
