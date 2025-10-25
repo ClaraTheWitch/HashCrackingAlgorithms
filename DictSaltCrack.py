@@ -31,3 +31,17 @@ def dictSaltCrack(shash, hfunc, dictionary = "PasswordDictionary.txt"):
             if (h.hexdigest() == str(shash[0])):
                 return str(password)[:len(password) - 1]
     return "not found"
+
+# dsListCrack()
+# @param shashList  array of tuples containing a string hash followed by a salt in plain text
+# @param hfunc  string representing the name of the function from hashlib used
+#   to get the hash value
+# @param dictionary  a textfile containing the passwords to check.
+#   PasswordDictionary.txt by default
+# @return  the password which generates the given hash
+def dsListCrack(shashList, hfunc, dictionary = "PasswordDictionary.txt"):
+
+    for i in range(0, len(shashList)):
+        shashList[i] = dictSaltCrack(shashList[i], str(hfunc), dictionary)
+
+    return shashList

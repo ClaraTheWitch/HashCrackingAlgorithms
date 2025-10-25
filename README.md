@@ -72,3 +72,9 @@ using the given hash function.
 This is a public function which takes a tuple containing a hash and a salt, a 
 hash function, and a dictionary (optional), and returns the password which 
 generates the given hash using the given hash function.
+
+#### dsListCrack(shashList, hfunc, dictionary)
+
+This is a public function which takes a list of tuples containing a hash and a 
+salt, a hash function, and a dictionary (optional), and returns a list of 
+passwords which generate the given hashes using the given hash function.
