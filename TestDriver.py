@@ -1,9 +1,8 @@
 # Test Driver
 # Author: Clara Siefke
-# Last Modified: October 24th 2025
+# Last Modified: October 25th 2025
 # Summary: Runs tests for all the functions in this repository. Some functions
 #   are recreated here due to being private.
-
 
 # __replaceCharAt() as found in BruteForceCrack.py
 def __replaceCharAt(string, oldIdx, newVal):
@@ -81,4 +80,11 @@ print("Test hashes: " + str(testHashes))
 print("First password: " + DictionaryCrack.dictionaryCrack(testHashes[0], 'sha512'))
 print("Second password: " + DictionaryCrack.dictionaryCrack(testHashes[1], 'sha512'))
 print("Third password: " + DictionaryCrack.dictionaryCrack(testHashes[2], 'sha512'))
+print("Fourth password: " + DictionaryCrack.dictionaryCrack(testHashes[3], 'sha512'))
+print("Fifth password: " + DictionaryCrack.dictionaryCrack(testHashes[4], 'sha512'))
+print("Sixth password: " + DictionaryCrack.dictionaryCrack(testHashes[5], 'sha512'))
+print("Seventh password: " + DictionaryCrack.dictionaryCrack(testHashes[6], 'sha512'))
+print("Eighth password: " + DictionaryCrack.dictionaryCrack(testHashes[7], 'sha512'))
+print("Ninth password: " + DictionaryCrack.dictionaryCrack(testHashes[8], 'sha512'))
+print("Tenth password: " + DictionaryCrack.dictionaryCrack(testHashes[9], 'sha512'))
 print("\n")
