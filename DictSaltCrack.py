@@ -26,4 +26,8 @@ def dictSaltCrack(shash, hfunc, dictionary = "PasswordDictionary.txt"):
             h.update((str(password)[:len(password)-1] + shash[1]).encode())
             if(h.hexdigest() == str(shash[0])):
                 return str(password)[:len(password)-1]
+            h = hashlib.new(str(hfunc))
+            h.update((shash[1] + str(password)[:len(password) - 1]).encode())
+            if (h.hexdigest() == str(shash[0])):
+                return str(password)[:len(password) - 1]
     return "not found"
