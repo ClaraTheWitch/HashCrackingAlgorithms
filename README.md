@@ -16,6 +16,8 @@
 
 ### Dependencies
 
+[Python 3.14.0](https://www.python.org/downloads/)
+
 ### Installation
 
 ### Execution
@@ -55,4 +57,10 @@ the given hashes.
 
 This is a public function which takes a hash, a hash function, and a 
 dictionary (optional), and returns the password which generates the given hash 
+using the given hash function.
+
+#### dictListCrack(hashList, hfunc, dictionary)
+
+This is a public function which takes a list of hashes, a hash function, and a 
+dictionary (optional), and returns the list of passwords which generate the given hashes 
 using the given hash function.
