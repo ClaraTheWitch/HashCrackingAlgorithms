@@ -85,3 +85,8 @@ passwords which generate the given hashes using the given hash function.
 
 This is a private function which takes an array and returns it with the 
 duplicate values removed.
+
+#### manglePassword(password, substitutions)
+
+This is a public function which takes a string password and a dictionary 
+mapping characters to arrays, and returns an array of mangled passwords.

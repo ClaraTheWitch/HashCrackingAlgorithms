@@ -10,3 +10,10 @@
 # @return  the given array with all duplicates removed
 def __removeDuplicates(array):
     return list(set(array))
+
+# manglePassword()
+# @param password  string representing the password to mangle
+# @param substitutions  a python dictionary mapping characters to arrays of substitutions
+def manglePassword(password, substitutions):
+    # SKELETON
+    return [password]
