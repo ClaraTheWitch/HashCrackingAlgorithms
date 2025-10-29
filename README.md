@@ -80,3 +80,8 @@ salt, a hash function, and a dictionary (optional), and returns a list of
 passwords which generate the given hashes using the given hash function.
 
 ### [PasswordMangler](PasswordMangler.py)
+
+#### __removeDuplicates(array)
+
+This is a private function which takes an array and returns it with the 
+duplicate values removed.
