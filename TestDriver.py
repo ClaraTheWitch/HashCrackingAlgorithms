@@ -3,8 +3,6 @@
 # Last Modified: October 29th 2025
 # Summary: Runs tests for all the functions in this repository. Some functions
 #   are recreated here due to being private.
-from PasswordMangler import manglePassword
-
 
 # __replaceCharAt() as found in BruteForceCrack.py
 def __replaceCharAt(string, oldIdx, newVal):

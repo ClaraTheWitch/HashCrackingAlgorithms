@@ -12,13 +12,22 @@
 
 ## Summary
 
+This repository provides functions for password cracking using brute force and 
+dictionary methods. It also provides functions for mangling passwords and 
+password dictionaries.
+
 ## Instructions
 
 ### Dependencies
 
 [Python 3.14.0](https://www.python.org/downloads/)
 
+[PyCharm](https://www.jetbrains.com/pycharm/download/?section=linux)
+
 ### Installation
+
+The program may be downloaded as a zip file from the repository on 
+[git.gay](https://git.gay/ClaraTheWitch/HashCrackingAlgorithms).
 
 ### Execution
 
