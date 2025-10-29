@@ -33,4 +33,7 @@ def manglePassword(password, substitutions):
 # @param substitutions  python dictionary mapping characters to arrays of substitutions
 def mangleDictionary(dictionary, substitutions):
     with open("Mangled" + str(dictionary), "a") as newFile:
-        newFile.write("Hello World!\n")
+        with open(dictionary) as oldFile:
+            for line in oldFile:
+                for password in manglePassword(line[:len(line)-1], substitutions):
+                    newFile.write(password + "\n")
