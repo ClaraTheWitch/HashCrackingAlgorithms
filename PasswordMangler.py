@@ -15,5 +15,15 @@ def __removeDuplicates(array):
 # @param password  string representing the password to mangle
 # @param substitutions  a python dictionary mapping characters to arrays of substitutions
 def manglePassword(password, substitutions):
-    # SKELETON
-    return [password]
+
+    passwords = [password]
+
+    for m in passwords:
+        for character in substitutions:
+            if m.find(character) != -1:
+                for i in range(len(substitutions[character])):
+                    passwords.append(m.replace(character, substitutions[character][i]))
+
+    passwords = __removeDuplicates(passwords)
+
+    return passwords
