@@ -8,7 +8,7 @@
 
 **Institution:** University of Aberdeen
 
-**Last Modified:** October 25th 2025
+**Last Modified:** October 29th 2025
 
 ## Summary
 
@@ -78,3 +78,5 @@ generates the given hash using the given hash function.
 This is a public function which takes a list of tuples containing a hash and a 
 salt, a hash function, and a dictionary (optional), and returns a list of 
 passwords which generate the given hashes using the given hash function.
+
+### [PasswordMangler](PasswordMangler.py)

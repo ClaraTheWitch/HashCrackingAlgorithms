@@ -1,0 +1,6 @@
+# Password Mangler
+# Author: Clara Siefke
+# Last Modified: October 29th 2025
+# Summary: Provides a function which takes a password dictionary and a python
+#   dictionary mapping characters to common substitutions, and creates a file
+#   containing mangled versions of those passwords.
