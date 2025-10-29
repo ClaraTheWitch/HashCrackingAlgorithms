@@ -29,8 +29,6 @@ password dictionaries.
 The program may be downloaded as a zip file from the repository on 
 [git.gay](https://git.gay/ClaraTheWitch/HashCrackingAlgorithms).
 
-### Execution
-
 ## Documentation
 
 ### [BruteForceCrack](BruteForceCrack.py)

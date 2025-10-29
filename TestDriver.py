@@ -57,8 +57,8 @@ print("Alphabet: " + alphabet)
 print("Test hashes: " + str(testHashes))
 print("First password: " + BruteForceCrack.bruteForceCrack(testHashes[0], 'sha512', alphabet, alphabet[0]))
 print("Second password: " + BruteForceCrack.bruteForceCrack(testHashes[1], 'sha512', alphabet, alphabet[0]))
-#print("Third password: " + BruteForceCrack.bruteForceCrack(testHashes[2], 'sha512', alphabet, alphabet[0]))
-#print("Fourth password: " + BruteForceCrack.bruteForceCrack(testHashes[3], 'sha512', alphabet, alphabet[0]))
+print("Third password: " + BruteForceCrack.bruteForceCrack(testHashes[2], 'sha512', alphabet, alphabet[0]))
+print("Fourth password: " + BruteForceCrack.bruteForceCrack(testHashes[3], 'sha512', alphabet, alphabet[0]))
 print("\n")
 
 import DictionaryCrack
