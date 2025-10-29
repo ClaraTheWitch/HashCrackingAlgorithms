@@ -9,8 +9,4 @@
 # @param array  an array
 # @return  the given array with all duplicates removed
 def __removeDuplicates(array):
-    for i in range(len(array)):
-        for j in range(len(array)):
-            if(array[i] == array[j]):
-                array.pop(j)
-    return array
+    return list(set(array))

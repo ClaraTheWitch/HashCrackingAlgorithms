@@ -1,6 +1,6 @@
 # Test Driver
 # Author: Clara Siefke
-# Last Modified: October 25th 2025
+# Last Modified: October 29th 2025
 # Summary: Runs tests for all the functions in this repository. Some functions
 #   are recreated here due to being private.
 
@@ -125,4 +125,14 @@ print("Seventh password: " + DictSaltCrack.dictSaltCrack(testHashes[6], 'sha512'
 print("Eighth password: " + DictSaltCrack.dictSaltCrack(testHashes[7], 'sha512'))
 print("Ninth password: " + DictSaltCrack.dictSaltCrack(testHashes[8], 'sha512'))
 print("Tenth password: " + DictSaltCrack.dictSaltCrack(testHashes[9], 'sha512'))
+print("\n")
+
+def __removeDuplicates(array):
+    return list(set(array))
+
+print("TESTING __removeDuplicates()")
+testArray = ["password", "PassworD", "password", "1", 1]
+print("Test array: " + str(testArray))
+print("New array should be (in variable order): " + str(["password", "PassworD", "1", 1]))
+print("New array: " + str(__removeDuplicates(testArray)))
 print("\n")
