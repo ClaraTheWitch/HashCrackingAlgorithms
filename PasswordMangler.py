@@ -20,9 +20,9 @@ def manglePassword(password, substitutions):
 
     for m in passwords:
         for character in substitutions:
-            if m.find(character) != -1:
+            if m.find(str(character)) != -1:
                 for i in range(len(substitutions[character])):
-                    passwords.append(m.replace(character, substitutions[character][i]))
+                    passwords.append(m.replace(str(character), str(substitutions[character][i])))
 
     passwords = __removeDuplicates(passwords)
 

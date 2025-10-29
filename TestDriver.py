@@ -3,6 +3,8 @@
 # Last Modified: October 29th 2025
 # Summary: Runs tests for all the functions in this repository. Some functions
 #   are recreated here due to being private.
+from PasswordMangler import manglePassword
+
 
 # __replaceCharAt() as found in BruteForceCrack.py
 def __replaceCharAt(string, oldIdx, newVal):
@@ -135,4 +137,17 @@ testArray = ["password", "PassworD", "password", "1", 1]
 print("Test array: " + str(testArray))
 print("New array should be (in variable order): " + str(["password", "PassworD", "1", 1]))
 print("New array: " + str(__removeDuplicates(testArray)))
+print("\n")
+
+import PasswordMangler
+
+print("TESTING manglePassword()")
+testDict = {
+    "a":["@","4"],
+    "o":[0] }
+testPassword = "password"
+print("Test Dictionary: " + str(testDict))
+print("Test Password: " + str(testPassword))
+print("New array should be (in variable order): " + str(["password", "p@ssword", "p4ssword", "passw0rd", "p@ssw0rd", "p4ssw0rd"]))
+print("New array: " + str(PasswordMangler.manglePassword(testPassword, testDict)))
 print("\n")
