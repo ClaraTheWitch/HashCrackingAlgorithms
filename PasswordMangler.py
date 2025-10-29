@@ -27,3 +27,10 @@ def manglePassword(password, substitutions):
     passwords = __removeDuplicates(passwords)
 
     return passwords
+
+# mangledDictionary()
+# @param dictionary  password dictionary as a text file
+# @param substitutions  python dictionary mapping characters to arrays of substitutions
+def mangleDictionary(dictionary, substitutions):
+    with open("Mangled" + str(dictionary), "a") as newFile:
+        newFile.write("Hello World!\n")

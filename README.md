@@ -90,3 +90,9 @@ duplicate values removed.
 
 This is a public function which takes a string password and a dictionary 
 mapping characters to arrays, and returns an array of mangled passwords.
+
+#### mangleDictionary(dictionary, substitutions)
+
+This is a public function which takes a password dictionary text file and a 
+python dictionary mapping characters to arrays, and then creates a new file 
+with mangled passwords.
