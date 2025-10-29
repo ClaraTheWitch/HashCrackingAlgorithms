@@ -151,3 +151,17 @@ print("Test Password: " + str(testPassword))
 print("New array should be (in variable order): " + str(["password", "p@ssword", "p4ssword", "passw0rd", "p@ssw0rd", "p4ssw0rd"]))
 print("New array: " + str(PasswordMangler.manglePassword(testPassword, testDict)))
 print("\n")
+
+print("TESTING mangleDictionary()")
+testDict = {
+    "A":["@","4"],
+    "a":["@","4"],
+    "S":["$"],
+    "s":["$"],
+    "O":[0],
+    "o":[0] }
+testFile = "PasswordDictionary.txt"
+print("Test Dictionary: " + str(testDict))
+print("Test File: " + str(testFile))
+PasswordMangler.mangleDictionary(testFile, testDict)
+print("\n")
