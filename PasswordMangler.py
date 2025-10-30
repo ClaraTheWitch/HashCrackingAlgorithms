@@ -22,7 +22,8 @@ def manglePassword(password, substitutions):
         for character in substitutions:
             if m.find(str(character)) != -1:
                 for i in range(len(substitutions[character])):
-                    passwords.append(m.replace(str(character), str(substitutions[character][i])))
+                    passwords.append(m.replace(str(character),
+                                               str(substitutions[character][i])))
 
     passwords = __removeDuplicates(passwords)
 
@@ -30,10 +31,12 @@ def manglePassword(password, substitutions):
 
 # mangledDictionary()
 # @param dictionary  password dictionary as a text file
-# @param substitutions  python dictionary mapping characters to arrays of substitutions
+# @param substitutions  python dictionary mapping characters to arrays of
+#   substitutions
 def mangleDictionary(dictionary, substitutions):
     with open("Mangled" + str(dictionary), "a") as newFile:
         with open(dictionary) as oldFile:
             for line in oldFile:
-                for password in manglePassword(line[:len(line)-1], substitutions):
+                for password in manglePassword(line[:len(line)-1],
+                                               substitutions):
                     newFile.write(password + "\n")

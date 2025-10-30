@@ -8,13 +8,15 @@
 
 **Institution:** University of Aberdeen
 
-**Last Modified:** October 29th 2025
+**Last Modified:** October 30th 2025
 
 ## Summary
 
 This repository provides functions for password cracking using brute force and 
 dictionary methods. It also provides functions for mangling passwords and 
-password dictionaries.
+password dictionaries. Deeper explanations can be found in the 
+[report](HashCrackingReport.pdf). Clarification on parameters and returned 
+values can be found commented above functions.
 
 ## Instructions
 
@@ -36,14 +38,14 @@ The program may be downloaded as a zip file from the repository on
 #### __replaceCharAt(string, oldIdx, newVal)
 
 This is a private function which takes a string, an index, and some value. It 
-then outputs a new string the character at the given index now replaced by the 
+then outputs a new string with the character at the given index now replaced by the 
 new value.
 
 #### __nextLex(string, alph)
 
 This is a private function which takes two strings, one being the string used 
 to get the next string in shortlex order, and the other containing the 
-characters to be considered.
+characters to be considered. It outputs the next string in shortlex order.
 
 #### bruteForceCrack(hash, hfunc, alph, password)
 

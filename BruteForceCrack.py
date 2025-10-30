@@ -28,7 +28,8 @@ def __replaceCharAt(string, oldIdx, newVal):
 def __nextLex(string, alph):
 
     if(string[len(string)-1] != alph[len(alph)-1]):
-        return __replaceCharAt(string, len(string)-1, alph[alph.rindex(string[len(string)-1]) + 1])
+        return __replaceCharAt(string, len(string)-1,
+                               alph[alph.rindex(string[len(string)-1]) + 1])
 
     elif(string[len(string)-1] == alph[len(alph)-1] and len(string) == 1 ):
         return alph[0]+alph[0]
@@ -53,7 +54,8 @@ def bruteForceCrack(hash, hfunc, alph, password):
         return password
 
     else:
-        return bruteForceCrack(str(hash), str(hfunc), str(alph), __nextLex(password, alph))
+        return bruteForceCrack(str(hash), str(hfunc), str(alph),
+                               __nextLex(password, alph))
 
 # bfListCrack()
 # @param hashList  array containing strings representing hashes
@@ -65,6 +67,7 @@ def bruteForceCrack(hash, hfunc, alph, password):
 def bfListCrack(hashList, hfunc, alph, password):
 
     for i in range(0, len(hashList)):
-        hashList[i] = bruteForceCrack(str(hashList[i]), str(hfunc), str(alph), str(password))
+        hashList[i] = bruteForceCrack(str(hashList[i]), str(hfunc), str(alph),
+                                      str(password))
 
     return hashList
